@@ -24,6 +24,7 @@ public class Program {
 
         System.out.printf("Amount to be paid in reais = %.2f", c);
 
+
         sc.close();
     }
 
